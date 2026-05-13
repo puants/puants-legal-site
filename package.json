@@ -1,0 +1,10 @@
+{
+  "name": "puants-legal-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "bun server.ts",
+    "dev": "bun --hot server.ts"
+  }
+}
